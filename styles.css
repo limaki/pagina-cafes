@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double+Ink&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Ubuntu&display=swap');
+@font-face {
+    font-family: 'sefora';
+    src: url('/sephora_hayden/sefora.ttf');
+} 
+
+/*La clase que viene hacer lo de sephora*/
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'sefora';
+
+}
+
+.cafe-prod{
+    width: 250px;
+    height: 380px;
+    border: 2px solid rgb(95, 191, 159);
+    margin-top: 90px;
+}
+/* * : todas las etiquetas */
+
+.cafe-prod img{
+    width: 247px;
+    height: 240px;
+    object-fit: cover;
+}
+
+.cafe-prod_flex{
+    display: flex;
+    flex-direction: column;
+    height: 130px;
+    align-items: center;
+    justify-content: center;
+    font-family: Inter;
+    gap: 7px;    
+}
+
+header{
+    background-color: rgb(89, 188, 155);    
+ 
+    height: 95px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: 1fr;
+}
+
+
+/* grillas -> columnas y filas*/ 
+
+.titulo-img{
+    display: flex;
+    gap: 8px;
+    color: white;
+}
+
+nav ul{
+    list-style: none;
+    font-size: 30px;
+    font-weight: 800;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 90px;
+    
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    
+}
+nav ul a{
+    text-decoration: none;
+    color: rgb(236, 245, 157);
+}
+
+.cafe{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+/*posicion flexible : acomodacion flexible*/
+
+/* grid : columnas y filas */
